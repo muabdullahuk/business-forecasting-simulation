@@ -31,6 +31,8 @@ def errors(series):
                 raise ValueError("Percentage errors require positive observations")
             records.append({k: abs(v/values[t]-1)*100
                             for k, v in predict(values[:t]).items()})
+    if not records:
+        raise ValueError("Need at least one block with seven observations")
     return {k: round(mean(row[k] for row in records), 3) for k in records[0]}
 
 
