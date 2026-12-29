@@ -1,0 +1,27 @@
+{
+  "mape_pct": {
+    "naive": 3.512,
+    "ma6": 3.849,
+    "es": 3.03
+  },
+  "production": {
+    "7800": {
+      "expected_gbp": 36400.0,
+      "loss_probability": 0.1,
+      "simulated_gbp": 36419.6,
+      "standard_error_gbp": 262.85
+    },
+    "9000": {
+      "expected_gbp": 52000.0,
+      "loss_probability": 0.1,
+      "simulated_gbp": 52028,
+      "standard_error_gbp": 375.5
+    },
+    "12000": {
+      "expected_gbp": 7000.0,
+      "loss_probability": 0.5,
+      "simulated_gbp": 6721.4,
+      "standard_error_gbp": 691.84
+    }
+  }
+}
