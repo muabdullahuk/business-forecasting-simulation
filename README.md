@@ -16,6 +16,12 @@ The model uses a £100 sale price, £80 unit cost, £30 salvage value and £100,
 
 The [tests](test_study.py) enumerate every integer quantity up to maximum demand. Beyond that point each additional unit loses £50. The 9,000-unit alternative extends the original two production scenarios.
 
+### What does the extra production risk buy?
+
+At demand of 5,000 units, the extra 1,200 units all go to salvage. Each costs £80 and recovers £30, so the extra loss is £60,000. At every other demand level in this model, all 1,200 sell at a £20 margin, adding £24,000. Weighting the two outcomes gives **0.9 × £24,000 − 0.1 × £60,000 = £15,600**.
+
+The break-even probability of low demand is 24,000 / 84,000, or **28.6%**. Above that probability, 7,800 units beat 9,000 on expected profit under the same demand levels and costs.
+
 ## Monthly prescribing items in Wales
 
 The recovered report gives the first and last ten monthly observations for Memantine Hydrochloride. January 2022 through October 2022 and December 2024 through September 2025 are separate evaluation blocks. The 25 intervening observations are unavailable in those tables.
